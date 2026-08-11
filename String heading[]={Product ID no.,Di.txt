@@ -1,0 +1,3 @@
+        String heading[]={"Product ID no.","Digital Product name","Brand name","Inward qty","Cost per qty"};
+        String data[][]={};
+        jtproducts=new JTable(data,heading);
